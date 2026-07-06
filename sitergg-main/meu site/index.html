@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+   <meta charset="UTF-8">
+   <title>Meu Primeiro Site</title>
+
+   
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <h1>Meu Primeiro Site</h1>
+   <img src="logo.png" width="150">
+   <h2>Trocar imagem</h2>
+
+<img id="imagem" src="img1.jpg" width="200">
+
+<br><br>
+
+<button onclick="trocarImagem()">Trocar Imagem</button>
+
+<script>
+function trocarImagem() {
+   document.getElementById("imagem").src = "img2.jpg";
+}
+</script>
+<h2>Tabela de Produtos</h2>
+
+<table border="1">
+   <tr>
+       <th>Produto</th>
+       <th>Preço</th>
+   </tr>
+
+   <tr>
+       <td>Arroz</td>
+       <td>R$ 20</td>
+   </tr>
+
+   <tr>
+       <td>Feijão</td>
+       <td>R$ 10</td>
+   </tr>
+     <tr>
+       <td>Batata</td>
+       <td>R$ 10 o kilo</td>
+   </tr>
+     <tr>
+       <td>Bolacha</td>
+       <td>R$ 8</td>
+   </tr>
+</table>
+<h2>Vídeo</h2>
+
+<video width="300" controls>
+   <source src="video.mp4" type="video/mp4">
+</video>
+<h2>Som</h2>
+
+<audio controls>
+   <source src="som.mp3" type="audio/mp3">
+</audio>
+
+
+</body>
+</html>
+

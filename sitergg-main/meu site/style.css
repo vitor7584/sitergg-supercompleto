@@ -1,0 +1,27 @@
+body {
+   background-color: #ff0000;
+   font-family: Arial;
+   text-align: center;
+}
+
+h1 {
+   color: rgb(253, 253, 255);
+}
+
+img {
+   border-radius: 10px;
+}
+
+table {
+   margin: auto;
+   background-color: white;
+}
+
+button {
+   padding: 10px;
+   background-color: blue;
+   color: white;
+   border: none;
+   border-radius: 5px;
+}
+
